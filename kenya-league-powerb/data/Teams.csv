@@ -1,0 +1,13 @@
+TeamID,Team,City,StadiumCapacity,SquadRating,Stadium,Budget_MKES
+T01,Nairobi Lions,Nairobi,60000,95,Kasarani Arena,126
+T02,Mombasa Mariners,Mombasa,35000,80,Coast Dome,116
+T03,Kisumu Hawks,Kisumu,30000,70,Lakeside Park,100
+T04,Nakuru Flamingos,Nakuru,25000,65,Rift Valley Ground,90
+T05,Eldoret Runners,Eldoret,28000,75,Highland Stadium,103
+T06,Thika Titans,Thika,18000,55,Pineapple Park,82
+T07,Machakos Mustangs,Machakos,15000,50,Hilltop Field,63
+T08,Nyeri Rhinos,Nyeri,16000,52,Mt Kenya Oval,76
+T09,Garissa Falcons,Garissa,12000,40,Desert Rose Ground,51
+T10,Kakamega Foxes,Kakamega,14000,45,Forest Arena,56
+T11,Malindi Waves,Malindi,13000,48,Beachfront Stadium,67
+T12,Naivasha Wolves,Naivasha,11000,38,Lakeview Park,60
