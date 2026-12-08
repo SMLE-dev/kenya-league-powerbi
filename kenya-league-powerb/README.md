@@ -20,11 +20,11 @@ A beginner-friendly data analysis project built in **Power BI**, using a fiction
 
 ## Dashboard
 
-![Overview](screenshots/overview.png)
-![League table](screenshots/league_table.png)
-![Home vs away](screenshots/home_vs_away.png)
-![Referees](screenshots/referees.png)
-![Players](screenshots/players.png)
+![Overview](football_analysis_screenshots/Overview.png)
+![League table](football_analysis_screenshots/league_table.png)
+![Home vs away](football_analysis_screenshots/home_vs_away.png)
+![Referees](football_analysis_screenshots/referees.png)
+![Players](football_analysis_screenshots/players.png)
 
 ## Data
 
